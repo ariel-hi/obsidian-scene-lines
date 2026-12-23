@@ -38,6 +38,12 @@ If the note already has properties, add just one of the names below to the exist
 | `sprig-pulse` | A single heartbeat |
 | `sprig-tide` | Two waves |
 
+## Take your chapter to Word
+
+A wave in Obsidian can become a line drawing in Word. I’m Ariel from CopySprig. I added an optional [Pandoc filter](EXPORT.md) that exports a centered line of three asterisks instead. Use it only when every top-level rule is a scene break.
+
+[Download the example chapter and filter](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes-1.1.0.zip) · [View the filter](sprig-scenes.lua)
+
 ## What changes
 
 - The snippet targets rendered horizontal rules in notes with a listed class. It leaves the Markdown unchanged. Notes without the class keep their usual rules.
