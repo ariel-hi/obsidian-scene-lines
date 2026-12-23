@@ -44,6 +44,8 @@ A wave in Obsidian can become a line drawing in Word. I’m Ariel from CopySprig
 
 [Download the example chapter and filter](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes-1.1.0.zip) · [View the filter](sprig-scenes.lua)
 
+[If you use some rules for other purposes, mark just the scene changes](EXPORT.md#when-only-some-rules-mark-scenes). This works in Pandoc without installing Quarto.
+
 ## What changes
 
 - The snippet targets rendered horizontal rules in notes with a listed class. It leaves the Markdown unchanged. Notes without the class keep their usual rules.

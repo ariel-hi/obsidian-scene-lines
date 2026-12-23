@@ -25,6 +25,34 @@ pandoc "My chapter.md" --lua-filter=sprig-scenes.lua -o "Chapter for import.docx
 
 The filter changes only top-level rules in DOCX output. It skips rules inside quotes, lists, tables, notes and fenced divs. It leaves code blocks alone. You can use it without Obsidian or CSS. The separate [Sprig Scenes stylesheet and preview](https://copysprig.com/css-dividers/#obsidian) decorate the same breaks while you write in Obsidian.
 
+## When only some rules mark scenes
+
+A line before an author’s note can stay a line. I tested this example in Pandoc 3.9 and 3.10 with the [selective filter from CopySprig’s Quarto extension](https://github.com/ariel-hi/quarto-scene-break/tree/v1.0.0). You can use it directly in Pandoc.
+
+Save [scene-break.lua](https://raw.githubusercontent.com/ariel-hi/quarto-scene-break/v1.0.0/_extensions/scene-break/scene-break.lua) beside a new file named `chapter.md`. Use this filter on its own. Keep the blank lines in the sample.
+
+```markdown
+The key turned once.
+
+::: {.scene-break}
+
+***
+
+:::
+
+Somebody on the other side turned it back.
+
+***
+
+Author’s note
+```
+
+```sh
+pandoc chapter.md --lua-filter=scene-break.lua -o selected-scenes.docx
+```
+
+In `selected-scenes.docx`, the first break is selectable text. The second stays an ordinary Word rule. Some previews hide that line. Only wrap the rules you want to change, and keep a copy of your original draft.
+
 ## Check before importing a full book
 
 [Vellum’s Word preparation guide](https://help.vellum.pub/importing/preparing/) describes the centered three-star marker for an ornamental break. Try one chapter and check each scene boundary before importing the rest. The Word file carries the marker. Choose the ornament in your book design software.
