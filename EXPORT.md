@@ -25,6 +25,32 @@ pandoc "My chapter.md" --lua-filter=sprig-scenes.lua -o "Chapter for import.docx
 
 The filter changes only top-level rules in DOCX output. It skips rules inside quotes, lists, tables, notes and fenced divs. It leaves code blocks alone. You can use it without Obsidian or CSS. The separate [Sprig Scenes stylesheet and preview](https://copysprig.com/css-dividers/#obsidian) decorate the same breaks while you write in Obsidian.
 
+## A scene heading after a break
+
+In [Last ferry](reading-room/01-tide.md), Mara buys a ticket dated fifty years in the future. Suppose you want to name that jump in time. Put a heading after the break, with a blank line between them.
+
+```markdown
+Mara fed her last coin to the ticket machine. It printed a date fifty years from now.
+
+***
+
+## Fifty years later
+
+At the far pier, an old woman waved. She was wearing Mara’s coat.
+```
+
+I tried three versions of that transition in each of the [six CopySprig sample notes](https://copysprig.com/downloads/sprig-scenes-reading-room.zip). Here’s what appeared between the paragraphs.
+
+| Markdown between paragraphs | Word via Pandoc 3.9 and Sprig Scenes | RTF via Standard Manuscript Format Export 1.2.0 |
+| --- | --- | --- |
+| `***` alone | Centered `***` | Centered `#` |
+| `***` followed by the heading above | Centered `***`, then the heading | Centered “Fifty years later” |
+| Heading alone | Heading | Centered “Fifty years later” |
+
+**If the heading is enough, leave out the stars.** That gives you one cue in either export. If you want a symbol alone, keep the stars and remove the heading. Check the recipient’s formatting instructions before choosing a file type.
+
+I checked the Word document XML and the RTF text from [Beth Dean’s parser and RTF exporter](https://github.com/hexennacht666/obsidian-standard-manuscript-format/tree/a30f9e66bdc09b6fa23ae40da14869caacfcf631). Neither put the note’s `cssclasses` property into the story. I ran the exporter outside Obsidian with its default settings. I haven’t checked the native app or desktop Word. The RTF column applies only to that exporter, which runs independently of the Pandoc filter.
+
 ## When only some rules mark scenes
 
 A line before an author’s note can stay a line. I tested this example in Pandoc 3.9 and 3.10 with the [selective filter from CopySprig’s Quarto extension](https://github.com/ariel-hi/quarto-scene-break/tree/v1.0.0). You can use it directly in Pandoc.

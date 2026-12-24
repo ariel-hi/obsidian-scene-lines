@@ -48,6 +48,8 @@ If the note already has properties, add just one of the names below to the exist
 
 A wave in Obsidian can become a line drawing in Word. I’m Ariel from CopySprig. I added an optional [Pandoc filter](EXPORT.md) that exports a centered line of three asterisks instead. Use it only when every top-level rule is a scene break.
 
+If you write time jumps as headings, [compare the Word and RTF results](EXPORT.md#a-scene-heading-after-a-break) before you add a second marker.
+
 [Download the example chapter and filter](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes-1.1.0.zip) · [View the filter](sprig-scenes.lua)
 
 [If you use some rules for other purposes, mark just the scene changes](EXPORT.md#when-only-some-rules-mark-scenes). This works in Pandoc without installing Quarto.
