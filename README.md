@@ -6,10 +6,16 @@ Use a wave for a sea story and three diamonds for a journal. Put `***` between t
 
 ![Six horizontal rules on light and dark paper. Spark has three stars, Orbit a ring, Deco three diamonds, Bloom a flower, Pulse a heartbeat and Tide a wave.](preview.jpg)
 
+## Try all six designs
+
+A ticket machine prints a date fifty years from now. I’m Ariel from CopySprig. I wrote [The return ticket](reading-room/Start%20here.md) so you can compare six scene breaks in your own theme. Each chapter already has its own design.
+
+[Download the six notes and CSS](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/Sprig-Scenes-Reading-Room.zip). Unzip the file and follow **reading-room → Start here.md**. The notes and stylesheet work offline.
+
 ## Try it in one note
 
-1. Download [sprig-scenes.css](sprig-scenes.css). In Obsidian on desktop, open **Settings → Appearance → CSS snippets**. Open the snippets folder, put the file there, reload snippets and turn on **sprig-scenes**.
-2. Open [Last ferry](last-ferry.md) in your vault, or paste the following into a new empty note in Source mode.
+1. Download [sprig-scenes.css](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes.css). In Obsidian on desktop, open **Settings → Appearance → CSS snippets**. Open the snippets folder, put the file there, reload snippets and turn on **sprig-scenes**.
+2. Save [Last ferry](https://raw.githubusercontent.com/ariel-hi/obsidian-scene-lines/main/last-ferry.md) as a Markdown file in your vault, or paste the following into a new empty note in Source mode.
 3. Switch to Reading view. Change `sprig-tide` to `sprig-orbit` in the note’s `cssclasses` list to swap the waves for a ring.
 
 ```markdown
