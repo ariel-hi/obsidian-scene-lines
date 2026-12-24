@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The return ticket | Six scene breaks for Obsidian | CopySprig</title>
+<meta name="description" content="Read a six-scene ferry story, compare illustrated rules with plain lines and see the Markdown behind each Obsidian note.">
+<style>/* Sprig Scenes for Obsidian | SPDX-License-Identifier: 0BSD
+   Copyright (c) 2026 Edamame Makers
+   In a note's cssclasses list add ONE of the following names.
+   sprig-spark, sprig-orbit, sprig-deco, sprig-bloom, sprig-pulse, sprig-tide
+   Leave a blank line on each side of *** in the body of the note. */
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *) {
+  display: grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  box-sizing: border-box;
+  width: 100%;
+  height: 1.5rem;
+  margin: 1.5rem auto;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  color: var(--sprig-ink, inherit);
+  background: linear-gradient(to right,
+    currentColor calc(50% - 2.5rem),
+    transparent 0 calc(50% + 2.5rem),
+    currentColor 0) center / 100% var(--sprig-weight, 2px) no-repeat;
+}
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::after { content: none; }
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+  content: "";
+  display: block;
+  position: static;
+  transform: none;
+  margin: 0;
+  border: 0;
+  width: 4rem;
+  max-width: 100%;
+  height: 1.5rem;
+  color: inherit;
+}
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-spark hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+  background: currentColor;
+  clip-path: polygon(0 50%, 10% 43%, 13% 20%, 16% 43%, 26% 50%, 44% 39%, 50% 0, 56% 39%, 74% 50%, 84% 43%, 87% 20%, 90% 43%, 100% 50%, 90% 57%, 87% 80%, 84% 57%, 74% 50%, 56% 61%, 50% 100%, 44% 61%, 26% 50%, 16% 57%, 13% 80%, 10% 57%);
+}
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-orbit hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+  background:
+    radial-gradient(circle, transparent .41rem, currentColor .45rem .53rem, transparent .57rem),
+    radial-gradient(circle at 50% 50%, currentColor 0.175rem, transparent 0.21rem),
+    radial-gradient(circle at 12% 50%, currentColor 0.1rem, transparent 0.135rem),
+    radial-gradient(circle at 88% 50%, currentColor 0.1rem, transparent 0.135rem);
+}
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-deco hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+  background: currentColor;
+  clip-path: polygon(0 50%, 12% 20%, 24% 50%, 32% 50%, 50% 3%, 68% 50%, 76% 50%, 88% 20%, 100% 50%, 88% 80%, 76% 50%, 68% 50%, 50% 97%, 32% 50%, 24% 50%, 12% 80%);
+}
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-bloom hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+  background:
+    radial-gradient(circle at 61% 50%, currentColor 0.215rem, transparent 0.25rem),
+    radial-gradient(circle at 55.5% 76%, currentColor 0.215rem, transparent 0.25rem),
+    radial-gradient(circle at 44.5% 76%, currentColor 0.215rem, transparent 0.25rem),
+    radial-gradient(circle at 39% 50%, currentColor 0.215rem, transparent 0.25rem),
+    radial-gradient(circle at 44.5% 24%, currentColor 0.215rem, transparent 0.25rem),
+    radial-gradient(circle at 55.5% 24%, currentColor 0.215rem, transparent 0.25rem),
+    radial-gradient(circle at 15% 50%, currentColor 0.06rem, transparent 0.095rem),
+    radial-gradient(circle at 85% 50%, currentColor 0.06rem, transparent 0.095rem);
+}
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-pulse hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+  background: currentColor;
+  clip-path: polygon(0 46%, 22% 46%, 30% 19%, 40% 66%, 50% 0, 61% 74%, 70% 26%, 78% 46%, 100% 46%, 100% 54%, 75% 54%, 71% 43%, 60% 100%, 50% 30%, 41% 94%, 30% 42%, 25% 54%, 0 54%);
+}
+
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-tide hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+  background:
+    radial-gradient(circle at 50% 100%, transparent .36rem, currentColor .4rem .48rem, transparent .52rem) 0 0 / 2rem 50% repeat-x,
+    radial-gradient(circle at 50% 0, transparent .36rem, currentColor .4rem .48rem, transparent .52rem) 1rem 100% / 2rem 50% repeat-x;
+}
+
+@media print, (forced-colors: active) {
+  :is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *) {
+    height: 0;
+    color: inherit;
+    background: none;
+    border-top: var(--sprig-weight, 2px) solid currentColor;
+  }
+  :is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before { display: none; }
+}
+
+
+*{box-sizing:border-box}
+body{margin:0;background:#d8e5e2;color:#103541;font:1rem/1.55 system-ui,sans-serif}
+main{max-width:43rem;margin:auto;padding:clamp(.75rem,4vw,2rem)}
+a{color:inherit;text-underline-offset:.22em}
+a:hover,summary:hover{color:var(--accent)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+body{--accent:#a03620;--paper:#fffaf0;--edge:#aec6c0;--ink:#103541}
+body:has(#night:checked){background:#091a21;color:#fff1d8;--ink:#fff1d8;--accent:#ffad83;--paper:#142f38;--edge:#42626a;color-scheme:dark}
+header,article{background:var(--paper);border:1px solid var(--edge);border-radius:1rem;overflow:hidden}
+header,article,footer{padding:clamp(1rem,5vw,2.2rem)}
+header{position:relative;padding-top:1.15rem;padding-bottom:1rem}
+small,.label{font:700 .74rem/1.55 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:var(--accent)}
+h1,h2,p{margin:0}
+h1,h2{font:normal clamp(2rem,7vw,3.6rem)/1.07 Georgia,serif;letter-spacing:-.045em}
+h1{margin:.45rem 0 .7rem}
+h2{font-size:clamp(1.85rem,6vw,2.6rem);margin:.3rem 0 1rem}
+nav,.tools,.meta{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
+nav{border-top:2px dashed var(--edge);margin-top:1rem;padding-top:.65rem;gap:.25rem .94rem;font-size:.9rem}
+nav a{padding:.35rem 0}
+@media(max-width:30rem){nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}}
+.tools{padding:.45rem .35rem;font-weight:600;font-size:.92rem}
+label{display:flex;align-items:center;gap:.45rem;cursor:pointer;min-height:2.75rem}
+input{width:1.15rem;height:1.15rem;margin:0;accent-color:var(--accent)}
+article{margin-bottom:1.25rem;scroll-margin-top:1rem;break-inside:avoid;box-shadow:0 4px 0 var(--edge)}
+article:target{border-color:var(--accent)}
+article p{font:clamp(1.16rem,3vw,1.44rem)/1.55 Georgia,serif}
+.meta{justify-content:space-between}
+hr{--sprig-ink:var(--accent)}
+body:has(#plain:checked) article.markdown-preview-view hr{background:none;border-top:2px solid currentColor;height:0;color:var(--ink)}
+body:has(#plain:checked) article.markdown-preview-view hr::before{display:none}
+details{border-top:1px solid var(--edge);margin-top:1.35rem;padding-top:.65rem;font-size:.94rem}
+article .meta:last-child{font-size:.9rem;margin-top:.5rem}
+summary{cursor:pointer;font-weight:650;padding:.35rem 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.88rem;border-left:3px solid var(--edge);padding-left:.8rem}
+footer p{margin:.8rem 0}
+footer{padding-top:.75rem}
+footer a{font-weight:650}
+@media print{body{background:white;color:black}header,article{background:white;box-shadow:none}.tools,nav,details,footer{display:none}}
+</style></head>
+<body><main id="start">
+<header><div class="meta"><small>CopySprig / Sprig Scenes</small></div>
+<h1>The return ticket</h1>
+<p>One coin buys Mara a trip fifty years into the future. Each scene uses the same three asterisks and a different CSS class.</p>
+<nav aria-label="Jump to a design"><a href="#tide">Tide</a> <a href="#orbit">Orbit</a> <a href="#deco">Deco</a> <a href="#bloom">Bloom</a> <a href="#pulse">Pulse</a> <a href="#spark">Spark</a></nav></header>
+<div class="tools"><label><input type="checkbox" id="night">Dark paper</label>
+<label><input type="checkbox" id="plain">Plain rules</label></div>
+<article id="tide" class="markdown-preview-view sprig-tide" aria-labelledby="chapter-1">
+<div class="meta label"><span>Crossing 01 / 06</span><span>Tide</span></div>
+<h2 id="chapter-1">Last ferry</h2>
+<p>Mara fed her last coin to the ticket machine. It printed a date fifty years from now.</p><hr><p>At the far pier, an old woman waved. She was wearing Mara’s coat.</p>
+<details><summary>See the Tide Markdown</summary>
+<pre><code>---
+cssclasses:
+  - sprig-tide
+---
+
+# Last ferry
+
+Mara fed her last coin to the ticket machine. It printed a date fifty years from now.
+
+***
+
+At the far pier, an old woman waved. She was wearing Mara’s coat.</code></pre>
+</details>
+<div class="meta"><a href="https://copysprig.com/css-dividers/#divider=tide.2.auto.light">Edit Tide for the web</a><a href="#start">All designs ↑</a></div></article>
+<article id="orbit" class="markdown-preview-view sprig-orbit" aria-labelledby="chapter-2">
+<div class="meta label"><span>Crossing 02 / 06</span><span>Orbit</span></div>
+<h2 id="chapter-2">The ring</h2>
+<p>The woman turned a brass ring on her finger. “I kept it for you.”</p><hr><p>Mara looked down. The green stain on her own finger had just begun to fade.</p>
+<details><summary>See the Orbit Markdown</summary>
+<pre><code>---
+cssclasses:
+  - sprig-orbit
+---
+
+# The ring
+
+The woman turned a brass ring on her finger. “I kept it for you.”
+
+***
+
+Mara looked down. The green stain on her own finger had just begun to fade.</code></pre>
+</details>
+<div class="meta"><a href="https://copysprig.com/css-dividers/#divider=orbit.2.auto.light">Edit Orbit for the web</a><a href="#start">All designs ↑</a></div></article>
+<article id="deco" class="markdown-preview-view sprig-deco" aria-labelledby="chapter-3">
+<div class="meta label"><span>Crossing 03 / 06</span><span>Deco</span></div>
+<h2 id="chapter-3">Three diamonds</h2>
+<p>Three diamonds were cut into the handrail. As a girl, Mara had carved two of them with a penknife.</p><hr><p>The third was still warm. A little girl on the stairs closed a knife and ran.</p>
+<details><summary>See the Deco Markdown</summary>
+<pre><code>---
+cssclasses:
+  - sprig-deco
+---
+
+# Three diamonds
+
+Three diamonds were cut into the handrail. As a girl, Mara had carved two of them with a penknife.
+
+***
+
+The third was still warm. A little girl on the stairs closed a knife and ran.</code></pre>
+</details>
+<div class="meta"><a href="https://copysprig.com/css-dividers/#divider=deco.2.auto.light">Edit Deco for the web</a><a href="#start">All designs ↑</a></div></article>
+<article id="bloom" class="markdown-preview-view sprig-bloom" aria-labelledby="chapter-4">
+<div class="meta label"><span>Crossing 04 / 06</span><span>Bloom</span></div>
+<h2 id="chapter-4">Sea lavender</h2>
+<p>In the pocket of the borrowed coat, Mara found a pressed flower and a note in her own hand. Plant this.</p><hr><p>By morning, the entire ferry was purple. Roots had taken hold of the pier.</p>
+<details><summary>See the Bloom Markdown</summary>
+<pre><code>---
+cssclasses:
+  - sprig-bloom
+---
+
+# Sea lavender
+
+In the pocket of the borrowed coat, Mara found a pressed flower and a note in her own hand. Plant this.
+
+***
+
+By morning, the entire ferry was purple. Roots had taken hold of the pier.</code></pre>
+</details>
+<div class="meta"><a href="https://copysprig.com/css-dividers/#divider=bloom.2.auto.light">Edit Bloom for the web</a><a href="#start">All designs ↑</a></div></article>
+<article id="pulse" class="markdown-preview-view sprig-pulse" aria-labelledby="chapter-5">
+<div class="meta label"><span>Crossing 05 / 06</span><span>Pulse</span></div>
+<h2 id="chapter-5">The engine</h2>
+<p>Mara put her ear to the deck. The engine beat twice, paused, beat twice again.</p><hr><p>In the silence between beats she heard the ticket machine on the other shore return her coin.</p>
+<details><summary>See the Pulse Markdown</summary>
+<pre><code>---
+cssclasses:
+  - sprig-pulse
+---
+
+# The engine
+
+Mara put her ear to the deck. The engine beat twice, paused, beat twice again.
+
+***
+
+In the silence between beats she heard the ticket machine on the other shore return her coin.</code></pre>
+</details>
+<div class="meta"><a href="https://copysprig.com/css-dividers/#divider=pulse.2.auto.light">Edit Pulse for the web</a><a href="#start">All designs ↑</a></div></article>
+<article id="spark" class="markdown-preview-view sprig-spark" aria-labelledby="chapter-6">
+<div class="meta label"><span>Crossing 06 / 06</span><span>Spark</span></div>
+<h2 id="chapter-6">The fare</h2>
+<p>A girl at the ticket machine searched her pockets. The last ferry was pulling away.</p><hr><p>Mara slid the coin under the glass. “Try again,” she said. This time the ticket said today.</p>
+<details><summary>See the Spark Markdown</summary>
+<pre><code>---
+cssclasses:
+  - sprig-spark
+---
+
+# The fare
+
+A girl at the ticket machine searched her pockets. The last ferry was pulling away.
+
+***
+
+Mara slid the coin under the glass. “Try again,” she said. This time the ticket said today.</code></pre>
+</details>
+<div class="meta"><a href="https://copysprig.com/css-dividers/#divider=spark.2.auto.light">Edit Spark for the web</a><a href="#start">All designs ↑</a></div></article>
+<footer><h2>Try it in your vault</h2>
+<p>I’m Ariel from CopySprig. I put all six notes and the stylesheet in one <a href="https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/Sprig-Scenes-Reading-Room.zip">free ZIP</a>. Open <strong>Start here.md</strong> in the reading-room folder for setup.</p>
+<p><a href="https://copysprig.com/css-dividers/#obsidian">Create a sample note on CopySprig</a></p>
+<p>This browser preview uses the actual snippet. Your Obsidian theme may look different. I used AI assistance for the story and code.</p>
+<a href="#start">Back to the designs</a> · <a href="https://github.com/ariel-hi/obsidian-scene-lines">Source and license</a>
+</footer></main></body></html>

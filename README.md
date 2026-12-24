@@ -8,6 +8,8 @@ Use a wave for a sea story and three diamonds for a journal. Put `***` between t
 
 ## Try all six designs
 
+[Read The return ticket in your browser](https://ariel-hi.github.io/obsidian-scene-lines/). Switch to dark paper or plain rules, then open the Markdown under a scene to see how I set its design. No installation required.
+
 A ticket machine prints a date fifty years from now. I’m Ariel from CopySprig. I wrote [The return ticket](reading-room/Start%20here.md) so you can compare six scene breaks in your own theme. Each chapter already has its own design.
 
 [Download the six notes and CSS](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/Sprig-Scenes-Reading-Room.zip). Unzip the file and follow **reading-room → Start here.md**. The notes and stylesheet work offline.
