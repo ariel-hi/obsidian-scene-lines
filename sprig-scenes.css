@@ -4,7 +4,7 @@
    sprig-spark, sprig-orbit, sprig-deco, sprig-bloom, sprig-pulse, sprig-tide
    Leave a blank line on each side of *** in the body of the note. */
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *) {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *) {
   display: grid;
   place-items: center;
   grid-template-columns: minmax(0, 1fr);
@@ -22,9 +22,9 @@
     currentColor 0) center / 100% var(--sprig-weight, 2px) no-repeat;
 }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::after { content: none; }
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::after { content: none; }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
   content: "";
   display: block;
   position: static;
@@ -37,12 +37,12 @@
   color: inherit;
 }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-spark hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-spark hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
   background: currentColor;
   clip-path: polygon(0 50%, 10% 43%, 13% 20%, 16% 43%, 26% 50%, 44% 39%, 50% 0, 56% 39%, 74% 50%, 84% 43%, 87% 20%, 90% 43%, 100% 50%, 90% 57%, 87% 80%, 84% 57%, 74% 50%, 56% 61%, 50% 100%, 44% 61%, 26% 50%, 16% 57%, 13% 80%, 10% 57%);
 }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-orbit hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-orbit hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
   background:
     radial-gradient(circle, transparent .41rem, currentColor .45rem .53rem, transparent .57rem),
     radial-gradient(circle at 50% 50%, currentColor 0.175rem, transparent 0.21rem),
@@ -50,12 +50,12 @@
     radial-gradient(circle at 88% 50%, currentColor 0.1rem, transparent 0.135rem);
 }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-deco hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-deco hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
   background: currentColor;
   clip-path: polygon(0 50%, 12% 20%, 24% 50%, 32% 50%, 50% 3%, 68% 50%, 76% 50%, 88% 20%, 100% 50%, 88% 80%, 76% 50%, 68% 50%, 50% 97%, 32% 50%, 24% 50%, 12% 80%);
 }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-bloom hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-bloom hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
   background:
     radial-gradient(circle at 61% 50%, currentColor 0.215rem, transparent 0.25rem),
     radial-gradient(circle at 55.5% 76%, currentColor 0.215rem, transparent 0.25rem),
@@ -67,23 +67,23 @@
     radial-gradient(circle at 85% 50%, currentColor 0.06rem, transparent 0.095rem);
 }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-pulse hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-pulse hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
   background: currentColor;
   clip-path: polygon(0 46%, 22% 46%, 30% 19%, 40% 66%, 50% 0, 61% 74%, 70% 26%, 78% 46%, 100% 46%, 100% 54%, 75% 54%, 71% 43%, 60% 100%, 50% 30%, 41% 94%, 30% 42%, 25% 54%, 0 54%);
 }
 
-:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-tide hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
+:is(.markdown-preview-view, .markdown-source-view.is-live-preview).sprig-tide hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before {
   background:
     radial-gradient(circle at 50% 100%, transparent .36rem, currentColor .4rem .48rem, transparent .52rem) 0 0 / 2rem 50% repeat-x,
     radial-gradient(circle at 50% 0, transparent .36rem, currentColor .4rem .48rem, transparent .52rem) 1rem 100% / 2rem 50% repeat-x;
 }
 
 @media print, (forced-colors: active) {
-  :is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *) {
+  :is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *) {
     height: 0;
     color: inherit;
     background: none;
     border-top: var(--sprig-weight, 2px) solid currentColor;
   }
-  :is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before { display: none; }
+  :is(.markdown-preview-view, .markdown-source-view.is-live-preview):is(.sprig-spark, .sprig-orbit, .sprig-deco, .sprig-bloom, .sprig-pulse, .sprig-tide) hr:not(.footnotes *, .internal-embed *, .markdown-embed *, .callout *, blockquote *, li *, .cm-active *)::before { display: none; }
 }

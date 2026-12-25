@@ -4,7 +4,7 @@ A line of three asterisks in Markdown can turn into a drawn rule in Word. I’m 
 
 ## Try the sample first
 
-1. Unzip the [export kit](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes-1.1.0.zip). Open `last-ferry.docx` to see the expected result.
+1. Unzip the [export kit](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.1/sprig-scenes-1.1.1.zip). Open `last-ferry.docx` to see the expected result.
 2. If you have Pandoc installed, open a terminal in the unzipped folder and run this command.
 
 ```sh

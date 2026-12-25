@@ -82,7 +82,7 @@ page.append("""<div class="tools"><label><input type="checkbox" id="night">Dark 
 <label><input type="checkbox" id="plain">Plain rules</label></div>""")
 page.extend(cards)
 page.append("""<footer><h2>Try it in your vault</h2>
-<p>I’m Ariel from CopySprig. I put all six notes and the stylesheet in one <a href="https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/Sprig-Scenes-Reading-Room.zip">free ZIP</a>. Open <strong>Start here.md</strong> in the reading-room folder for setup.</p>
+<p>I’m Ariel from CopySprig. I put all six notes and the stylesheet in one <a href="https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.1/Sprig-Scenes-Reading-Room.zip">free ZIP</a>. Open <strong>Start here.md</strong> in the reading-room folder for setup.</p>
 <p><a href="https://copysprig.com/css-dividers/#obsidian">Create a sample note on CopySprig</a></p>
 <p>This browser preview uses the actual snippet. Your Obsidian theme may look different. I used AI assistance for the story and code.</p>
 <a href="#start">Back to the designs</a> · <a href="https://github.com/ariel-hi/obsidian-scene-lines">Source and license</a>

@@ -57,7 +57,7 @@ If the note already has properties, add just one of the names below to the exist
 
 A wave in Obsidian can become a line drawing in Word. I’m Ariel from CopySprig. I added an optional [Pandoc filter](https://github.com/ariel-hi/obsidian-scene-lines/blob/main/EXPORT.md) that exports a centered line of three asterisks instead. Use it only when every top-level rule is a scene break.
 
-[Download the example chapter and filter](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes-1.1.0.zip) · [View the filter](https://github.com/ariel-hi/obsidian-scene-lines/blob/main/sprig-scenes.lua)
+[Download the example chapter and filter](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.1/sprig-scenes-1.1.1.zip) · [View the filter](https://github.com/ariel-hi/obsidian-scene-lines/blob/main/sprig-scenes.lua)
 
 ## What changes
 

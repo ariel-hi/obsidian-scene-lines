@@ -12,11 +12,11 @@ Use a wave for a sea story and three diamonds for a journal. Put `***` between t
 
 A ticket machine prints a date fifty years from now. I’m Ariel from CopySprig. I wrote [The return ticket](reading-room/Start%20here.md) so you can compare six scene breaks in your own theme. Each chapter already has its own design.
 
-[Download the six notes and CSS](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/Sprig-Scenes-Reading-Room.zip). Unzip the file and follow **reading-room → Start here.md**. The notes and stylesheet work offline.
+[Download the six notes and CSS](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.1/Sprig-Scenes-Reading-Room.zip). Unzip the file and follow **reading-room → Start here.md**. The notes and stylesheet work offline.
 
 ## Try it in one note
 
-1. Download [sprig-scenes.css](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes.css). In Obsidian on desktop, open **Settings → Appearance → CSS snippets**. Open the snippets folder, put the file there, reload snippets and turn on **sprig-scenes**.
+1. Download [sprig-scenes.css](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.1/sprig-scenes.css). In Obsidian on desktop, open **Settings → Appearance → CSS snippets**. Open the snippets folder, put the file there, reload snippets and turn on **sprig-scenes**.
 2. Save [Last ferry](https://raw.githubusercontent.com/ariel-hi/obsidian-scene-lines/main/last-ferry.md) as a Markdown file in your vault, or paste the following into a new empty note in Source mode.
 3. Switch to Reading view. Change `sprig-tide` to `sprig-orbit` in the note’s `cssclasses` list to swap the waves for a ring.
 
@@ -52,7 +52,7 @@ A wave in Obsidian can become a line drawing in Word. I’m Ariel from CopySprig
 
 If you write time jumps as headings, [compare the Word and RTF results](EXPORT.md#a-scene-heading-after-a-break) before you add a second marker.
 
-[Download the example chapter and filter](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/sprig-scenes-1.1.0.zip) · [View the filter](sprig-scenes.lua)
+[Download the example chapter and filter](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.1/sprig-scenes-1.1.1.zip) · [View the filter](sprig-scenes.lua)
 
 [If you use some rules for other purposes, mark just the scene changes](EXPORT.md#when-only-some-rules-mark-scenes). This works in Pandoc without installing Quarto.
 
@@ -70,6 +70,8 @@ If you write time jumps as headings, [compare the Word and RTF results](EXPORT.m
 ```
 
 ## Compatibility
+
+I excluded rules inside footnotes from all six designs in 1.1.1. If you already use Sprig Scenes, replace the CSS file and reload snippets. Your notes can stay as they are.
 
 Reading view is the primary target. Live Preview can show the ornament where the editor renders a horizontal rule away from the cursor. Source mode shows Markdown. The preview above was rendered from the CSS in a browser. We checked light and dark examples and representative note markup in Chrome. Native Obsidian and individual themes have not been tested. If you see a second ornament, try disabling other horizontal rule snippets first.
 

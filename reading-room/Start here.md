@@ -13,7 +13,7 @@ A ferry ticket takes Mara fifty years into the future. I’m Ariel from CopySpri
 
 ## Try the designs in Obsidian on desktop
 
-1. Unzip the [reading room](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.0/Sprig-Scenes-Reading-Room.zip). In Obsidian, go to **Settings → Appearance → CSS snippets**. Open the snippets folder. If you already use Sprig Scenes 1.1.0, skip to step 3.
+1. Unzip the [reading room](https://github.com/ariel-hi/obsidian-scene-lines/releases/download/v1.1.1/Sprig-Scenes-Reading-Room.zip). In Obsidian, go to **Settings → Appearance → CSS snippets**. Open the snippets folder. If you already use Sprig Scenes 1.1.1, skip to step 3.
 2. Put the included sprig-scenes.css in the snippets folder. Reload snippets and enable **sprig-scenes**.
 3. Copy the entire **reading-room** folder into your vault. Open this note there and follow any title above in Reading view.
 
